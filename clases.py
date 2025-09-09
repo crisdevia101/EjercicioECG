@@ -14,8 +14,6 @@ class Indices:
 
     #Metodos propiedades
         
-    def __str__(self):
-        return self.__pot_d, self.__pot_t, self.__pot_a1, self.__pot_a2, self.__pot_b, self.__pot_g
     def verPot_D(self):
         return self.__pot_d
     def asignarPot_D(self,p):
